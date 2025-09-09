@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="330767d2-9703-47a3-b5a5-c45fb31585bf">
+  <producedTypes>
+    <selectionType typeId="98fe3891-4844-4b8b-9c7d-d87831888148" valueTypeId="7eecbcf6-cc9a-4567-9bf4-1b01198fc8bb"/>
+    <listType typeId="a74f6501-389d-4361-9cf2-a256790a775d" valueTypeId="11845566-f286-4dbd-a0c9-2dbe4fdf9a6f"/>
+    <managerType typeId="7125dc5d-0e57-42ce-bcb9-6a46373b3901" valueTypeId="c02a40ed-2edc-4c3b-a6d5-614cef0d622d"/>
+    <recordSetType typeId="a44a5b69-1856-42c2-816c-08b7158dd115" valueTypeId="bd883803-7c52-4ed0-ab44-7db652e9b007"/>
+    <recordKeyType typeId="ea6332ba-cf28-4491-90c4-703cd0d9f08d" valueTypeId="32876a03-369e-4d6d-a6c2-b630e162bfc6"/>
+    <recordType typeId="863702f9-7473-47cc-87fb-0001ddf7b13f" valueTypeId="3c398141-1013-454c-96ad-04000edab97d"/>
+  </producedTypes>
+  <name>УчетЗатрат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет затрат</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="97873caf-fcc8-482f-b0a9-5716c045edb2">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="86fcd7ea-84e6-44d4-bb88-67fa5882e88e">
+    <name>СтатьяЗатрат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья затрат</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиЗатрат</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

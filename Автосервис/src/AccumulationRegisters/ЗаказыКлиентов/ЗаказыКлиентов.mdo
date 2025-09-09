@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42e9daa0-6d95-4c23-bcd3-92c477d6be4e">
+  <producedTypes>
+    <selectionType typeId="e23547db-8f34-4564-959e-fb2aa4134f5e" valueTypeId="943f4119-29fe-48d7-affb-875631c27123"/>
+    <listType typeId="b496bfce-fea3-4feb-b7ad-6b741b3f2d5b" valueTypeId="136d3b77-86e3-4d9f-9d3d-d3abd6ea7934"/>
+    <managerType typeId="47599239-7649-4988-b608-4e812b9d1633" valueTypeId="3fad0db9-929a-49a8-b41a-08c1223e2e5d"/>
+    <recordSetType typeId="1df152ee-1dbc-40d5-a5bf-74098f663c26" valueTypeId="a843f89b-8127-4749-aed8-d9c643fb9760"/>
+    <recordKeyType typeId="287f22d6-a77f-44fb-9aec-d1c2634aa723" valueTypeId="1139dfc0-3593-48f4-a231-e131edb702f2"/>
+    <recordType typeId="40254347-aaee-47c0-9314-4471ed781dca" valueTypeId="267906dc-43af-4ff4-9e43-f5f7671bccd0"/>
+  </producedTypes>
+  <name>ЗаказыКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказы клиентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="5381e338-f781-4709-9ff4-393d2cf4a2e7">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="c6c81fc8-2dd2-49e1-a6dc-f0c336930107">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="d57cfc95-646c-4d83-b31a-4d1a19f37a61">
+    <name>ЗаказКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ клиента</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказНаряд</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

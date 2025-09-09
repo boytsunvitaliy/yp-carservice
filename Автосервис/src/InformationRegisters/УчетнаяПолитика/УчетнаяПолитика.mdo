@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1cabccf2-be1d-4c68-b624-b6dcf9c9e0f5">
+  <producedTypes>
+    <selectionType typeId="d4aedff8-699c-4991-a9d9-82f73f13d86e" valueTypeId="1f92d60e-f45d-4c52-a212-3b75e50c6be1"/>
+    <listType typeId="f4bb0263-33c4-4d96-a39e-c0ecc01ae2ca" valueTypeId="31d6b0f9-4f9d-41bf-a0c4-634c2937417e"/>
+    <managerType typeId="ebfb06a4-cfb4-486a-803c-8c41830e5145" valueTypeId="ada72b87-c917-44ce-80a5-dfe9f6b7d6db"/>
+    <recordSetType typeId="d3724dc0-6453-4477-a763-5e6ad6d3972f" valueTypeId="0a1b697c-09f7-4da1-90bf-cb003415825b"/>
+    <recordKeyType typeId="13033684-8aca-4d10-bcd3-e5af3365e57b" valueTypeId="6eda1b7b-65b7-4061-9984-d97b8434cd27"/>
+    <recordType typeId="705f705c-ffe6-4de0-8a1b-6bbfd191ac5b" valueTypeId="794ac6da-2655-4b78-9ff9-7573a8481cff"/>
+    <recordManagerType typeId="cf7966ea-362f-4674-92b9-9246fc603a22" valueTypeId="21953d6c-eb9a-4f3b-b3cd-82b4fc8f0cfa"/>
+  </producedTypes>
+  <name>УчетнаяПолитика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </recordPresentation>
+  <resources uuid="8776a8d7-9181-4e43-8eb8-bf229909f80c">
+    <name>СпособУчетаЗапасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Способ учета запасов</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СпособыСписанияЗапасов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>

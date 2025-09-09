@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfAccounts xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55a00a62-7e3c-4304-aea0-613b9f8d65d4">
+  <producedTypes>
+    <objectType typeId="9e3fea1b-9967-4bc7-bef3-2026b775aec3" valueTypeId="0c26d951-82a1-45ea-973e-953ea5433325"/>
+    <refType typeId="3dc7c28f-411f-4d35-a71f-42a5bad787b5" valueTypeId="b97510ca-0a40-41ca-9359-061cdbf01020"/>
+    <selectionType typeId="c77c0657-7189-4bbd-b842-510d5598cbec" valueTypeId="e772f5ee-025c-45aa-80b3-7f7e8a944951"/>
+    <listType typeId="340a3153-ed73-42ab-8878-f3e3bfc9332f" valueTypeId="5a6c6377-d4ab-4832-b3a9-31956c95665e"/>
+    <managerType typeId="82e9b428-716c-4889-ada5-8959b3ab3cb7" valueTypeId="b7a94e80-22a4-496b-bf60-35cf06c902ee"/>
+    <extDimensionTypes typeId="2590288f-8ba6-4ded-b101-1cad21d5b8fd" valueTypeId="55617cb5-71d8-4f70-af38-abed4c886a98"/>
+    <extDimensionTypesRow typeId="38078b74-9240-473e-b681-f0d6ac5d0181" valueTypeId="11d90514-df47-45c9-a9b6-519e66b829d7"/>
+  </producedTypes>
+  <name>Хозрасчетный</name>
+  <synonym>
+    <key>ru</key>
+    <value>План счетов бухгалтерского учета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfAccounts.Хозрасчетный.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfAccounts.Хозрасчетный.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Счет бухгалтерского учета</value>
+  </objectPresentation>
+  <extDimensionTypes>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные</extDimensionTypes>
+  <maxExtDimensionCount>1</maxExtDimensionCount>
+  <codeLength>9</codeLength>
+  <descriptionLength>120</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <predefined>
+    <items id="b831814d-61cd-442f-a120-aab95ad88758">
+      <name>Материалы</name>
+      <description>Материалы</description>
+      <code>10       </code>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Номенклатура</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="e0ae9a75-8d8a-4d46-b63c-b1055bd877e1">
+      <name>Товары</name>
+      <description>Товары</description>
+      <code>41       </code>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Номенклатура</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="85217f4e-1cbd-4390-b17e-6f8dbf6b53ae">
+      <name>РасходыНаПродажу</name>
+      <description>Расходы на продажу</description>
+      <code>44       </code>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.СтатьиЗатрат</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="485d661f-5e3b-4c60-b113-d2050d3ecf4c">
+      <name>Касса</name>
+      <description>Касса</description>
+      <code>50       </code>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Кассы</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="b97584d8-88e2-47d4-b19b-2c27d4ff7876">
+      <name>РасчетыСПоставщиками</name>
+      <description>Расчеты с поставщиками</description>
+      <code>60       </code>
+      <accountType>ActivePassive</accountType>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Контрагенты</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="320da78f-8ae9-4ed1-896d-4530e70e305d">
+      <name>РасчетыСПокупателями</name>
+      <description>Расчеты с покупателями</description>
+      <code>62       </code>
+      <accountType>ActivePassive</accountType>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Контрагенты</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="cc09fc66-070a-43e8-8603-814f41f5a159">
+      <name>РасчетыСПерсоналомПоОплатеТруда</name>
+      <description>Расчеты с персоналом по оплате труда</description>
+      <code>70       </code>
+      <accountType>ActivePassive</accountType>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Сотрудники</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="05e06061-87c8-4a98-a144-c9f8edaf7e75">
+      <name>РасчетыСПодотчетнымиЛицами</name>
+      <description>Расчеты с подотчетными лицами</description>
+      <code>71       </code>
+      <accountType>ActivePassive</accountType>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.Сотрудники</characteristicType>
+      </extDimensionTypes>
+    </items>
+    <items id="b79378a9-378d-4a98-873a-dbe9e16e7588">
+      <name>Продажи</name>
+      <description>Продажи</description>
+      <code>90       </code>
+      <accountType>ActivePassive</accountType>
+    </items>
+    <items id="5d44deeb-f36b-44a0-8d9e-f662f7490223">
+      <name>ПрочиеДоходыИРасходы</name>
+      <description>Прочие доходы и расходы</description>
+      <code>91       </code>
+      <accountType>ActivePassive</accountType>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfAccounts>

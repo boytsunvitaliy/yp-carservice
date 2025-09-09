@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd0de1c1-5e23-4d42-a0ad-d660f0e807d4">
+  <name>Справочники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочники</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Справочники</picture>
+  </picture>
+  <content>Catalog.Номенклатура</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Catalog.Должности</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.Договоры</content>
+  <content>Catalog.Организации</content>
+  <content>Catalog.СтатьиЗатрат</content>
+  <content>Catalog.ИсточникиИнформации</content>
+  <content>Catalog.Пользователи</content>
+  <content>Catalog.Кассы</content>
+  <content>Catalog.ОписаниеЦветовДляТехпаспорта</content>
+  <content>Catalog.ЦветаАвтомобилей</content>
+  <content>Catalog.МоделиАвтомобилей</content>
+  <content>Catalog.Автомобили</content>
+  <content>Catalog.Склады</content>
+  <content>InformationRegister.КадроваяИсторияСотрудников</content>
+  <content>Catalog.ГрафикиРаботыСотрудников</content>
+  <content>InformationRegister.ГрафикиРаботыПредприятия</content>
+  <content>CalculationRegister.Начисления</content>
+</mdclass:Subsystem>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2aa0daf-5270-445a-bf2b-13654ae48b4e">
+  <producedTypes>
+    <objectType typeId="af29a979-4970-4c84-a812-abfcdd53cb27" valueTypeId="b2d1cf73-3469-4ed4-86b3-00dbf444f733"/>
+    <refType typeId="665db237-3ee7-4cf6-8631-1684e9a7c36e" valueTypeId="e7acbc0c-3c6a-4ab2-bfd4-cc64f185b4d4"/>
+    <selectionType typeId="500a29b0-5ee2-4402-8df5-bb0d2b646435" valueTypeId="2ff1c71e-0d77-47cc-8c41-827c9971ffbd"/>
+    <listType typeId="574d6a1d-6e4d-47d6-a995-84d5363ed606" valueTypeId="27b93379-6c71-45b8-9a44-5e6a649cb130"/>
+    <managerType typeId="f69f6b3a-94a7-447e-8eef-d81095549fd9" valueTypeId="5cb1323a-7bd0-4c2c-9f2c-faffbee0f26a"/>
+  </producedTypes>
+  <name>Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Должности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Должности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Должности.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Должности.Form.ФормаСписка</defaultListForm>
+  <forms uuid="7cca784d-207d-4fad-959c-be2e402f93f6">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d2839e89-c6dc-4b9d-8a23-710bd105fc7c">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="876d6391-a8a8-4820-8051-6323978a8165">
+  <producedTypes>
+    <objectType typeId="64f12741-ae65-4d36-b8ed-8e845010ac72" valueTypeId="b0e7ffd3-c131-4043-8786-684c4a220cc3"/>
+    <refType typeId="40e7f061-fefb-486d-9b59-5f6985bd448c" valueTypeId="0d75da14-6214-4b3a-a72f-41409d8c1f38"/>
+    <selectionType typeId="7c4a50d4-3f48-4062-832a-584de67374ea" valueTypeId="a7b7ba58-e80c-43f2-8f59-e8d2f7d6030a"/>
+    <listType typeId="21c4c2a8-ea15-486b-82c3-56747d5382b7" valueTypeId="757cab3b-54bb-4be0-8ea5-b0d05753a265"/>
+    <managerType typeId="3d61c278-94c7-4d58-812b-fe983fb07a30" valueTypeId="11eac282-d010-49db-a732-ef6a9662f9e9"/>
+  </producedTypes>
+  <name>МоделиАвтомобилей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модели автомобилей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МоделиАвтомобилей.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.МоделиАвтомобилей.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Модель автомобиля</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.МоделиАвтомобилей.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.МоделиАвтомобилей.Form.ФормаСписка</defaultListForm>
+  <forms uuid="cbc0b3bc-1802-4872-8145-7354b784c6e4">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="98bc913e-5492-49d1-8ef1-089ba988eb8f">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

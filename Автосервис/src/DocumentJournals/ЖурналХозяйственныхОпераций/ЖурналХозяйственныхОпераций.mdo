@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5726460-c39e-492d-a2ca-12824eedef0b">
+  <producedTypes>
+    <selectionType typeId="0dbbefbc-3186-4b60-ba4a-7dfb8c173986" valueTypeId="67f15ca8-d779-4e13-ac65-4500f5a240ff"/>
+    <listType typeId="e1457e5c-34e6-4e65-963a-3888b1bb5519" valueTypeId="e7d474f7-6e1b-4537-a59a-050c85d0de8c"/>
+    <managerType typeId="1ae8f14d-7f86-4f5b-a117-2c82217efa15" valueTypeId="5df16813-40b8-4e0f-84e2-c5bf149cbb01"/>
+  </producedTypes>
+  <name>ЖурналХозяйственныхОпераций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журнал хозяйственных операций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.ПоступлениеТоваровИУслуг</registeredDocuments>
+  <registeredDocuments>Document.Реализация</registeredDocuments>
+  <registeredDocuments>Document.ПриходныйКассовыйОрдер</registeredDocuments>
+  <registeredDocuments>Document.РасходныйКассовыйОрдер</registeredDocuments>
+  <registeredDocuments>Document.НачислениеЗарплаты</registeredDocuments>
+  <registeredDocuments>Document.БольничныйЛист</registeredDocuments>
+  <registeredDocuments>Document.Премия</registeredDocuments>
+  <columns uuid="b30fe9cc-2068-4612-abd2-00940756b57a">
+    <name>ВидОперации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид операции</value>
+    </synonym>
+    <references>Document.ПриходныйКассовыйОрдер.Attribute.ВидОперации</references>
+    <references>Document.РасходныйКассовыйОрдер.Attribute.ВидОперации</references>
+  </columns>
+  <columns uuid="d1ef668f-2286-40fb-937d-5b0e10def554">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <references>Document.ПоступлениеТоваровИУслуг.Attribute.Договор</references>
+    <references>Document.ПриходныйКассовыйОрдер.Attribute.Плательщик</references>
+    <references>Document.РасходныйКассовыйОрдер.Attribute.Получатель</references>
+    <references>Document.Реализация.Attribute.Контрагент</references>
+  </columns>
+  <columns uuid="b3693ebc-7baa-436b-a0e6-d094b0cd23dc">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <references>Document.ПоступлениеТоваровИУслуг.Attribute.СуммаДокумента</references>
+    <references>Document.ПриходныйКассовыйОрдер.Attribute.СуммаДокумента</references>
+    <references>Document.РасходныйКассовыйОрдер.Attribute.СуммаДокумента</references>
+    <references>Document.Реализация.Attribute.СуммаДокумента</references>
+  </columns>
+</mdclass:DocumentJournal>

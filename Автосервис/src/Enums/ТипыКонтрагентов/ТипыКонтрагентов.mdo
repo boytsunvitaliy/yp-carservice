@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e760b6d-3a8f-4c3d-bc0e-461c905c3d7e">
+  <producedTypes>
+    <refType typeId="8b7a3166-072c-4634-bc9e-0ca9500c7b26" valueTypeId="5603b22b-9256-4a26-bc6d-e7e83d5efc40"/>
+    <listType typeId="de430742-c7ec-4a7f-8bab-326dd8c7b87b" valueTypeId="35d01b22-76fc-4d40-9220-61d6b451f86e"/>
+    <managerType typeId="00ec1ce5-5237-45c0-aa6e-97a8cc4acde7" valueTypeId="967b9fb9-8ebc-4484-99a4-f77f092f704c"/>
+  </producedTypes>
+  <name>ТипыКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы контрагентов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d637430a-23a0-4862-986d-496f6d6a0719">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="73eeb3bf-3f64-4d16-bf52-b8e69fc34cca">
+    <name>Покупатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Покупатель</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

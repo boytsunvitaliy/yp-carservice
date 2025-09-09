@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7e0b57d-afb6-4339-be12-fbb83cd807ba">
+  <name>Продажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Продажи</picture>
+  </picture>
+  <content>Catalog.Номенклатура</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.Договоры</content>
+  <content>Catalog.ИсточникиИнформации</content>
+  <content>Catalog.ОписаниеЦветовДляТехпаспорта</content>
+  <content>Catalog.ЦветаАвтомобилей</content>
+  <content>Catalog.МоделиАвтомобилей</content>
+  <content>Catalog.Автомобили</content>
+  <content>Catalog.Склады</content>
+  <content>Document.ЗаказНаряд</content>
+  <content>Document.Реализация</content>
+  <content>InformationRegister.УчетнаяПолитика</content>
+  <content>AccumulationRegister.ТоварыНаСкладах</content>
+  <content>AccumulationRegister.ЗаказыКлиентов</content>
+  <content>AccumulationRegister.Продажи</content>
+  <content>AccumulationRegister.УчетЗатрат</content>
+  <content>AccumulationRegister.МатериалыЗаказчиков</content>
+  <content>InformationRegister.ЦеныНоменклатуры</content>
+  <content>Report.ТоварыНаСкладах</content>
+  <content>Report.Продажи</content>
+  <content>Report.ФинансовыйРезультат</content>
+  <content>Report.МатериалыЗаказчиков</content>
+</mdclass:Subsystem>

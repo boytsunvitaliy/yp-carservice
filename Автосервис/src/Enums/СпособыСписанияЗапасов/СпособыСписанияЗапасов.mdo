@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a7ad08d-9f43-4af5-b005-ce3b792fc238">
+  <producedTypes>
+    <refType typeId="bfd24b2a-0016-4bcf-b8ad-0084c83a6e78" valueTypeId="55555458-b987-4077-839b-e2bee95f73f5"/>
+    <listType typeId="74346d46-1465-4206-adf6-e34a13fd1925" valueTypeId="e853f30b-9d8d-4069-807f-d7e49a5e9d61"/>
+    <managerType typeId="5232f936-57dc-4247-9f9c-6695fd76df87" valueTypeId="dd3ecec3-d84a-46be-a272-153e45b74242"/>
+  </producedTypes>
+  <name>СпособыСписанияЗапасов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способы списания запасов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c57eabc6-9f4d-4930-81fb-71cb301a74fc">
+    <name>ПоСредней</name>
+    <synonym>
+      <key>ru</key>
+      <value>По средней</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="423daad2-dec0-4aa9-9f36-965d12bef2e2">
+    <name>FEFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>FEFO</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

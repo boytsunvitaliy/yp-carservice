@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05af003d-daa1-4076-88c8-e56bbfaced71">
+  <producedTypes>
+    <refType typeId="42b0eb8c-9046-43b0-ae79-5abac0aa8eee" valueTypeId="d65b3429-a4b7-47de-857b-57baf9087cfd"/>
+    <listType typeId="fec3d1b6-1ab6-4fb8-a974-fcaa3dd40e3e" valueTypeId="d3f40656-77a1-4cbd-9b18-123cdc4debc9"/>
+    <managerType typeId="c1472f88-9789-402e-a457-375ad1af6eb9" valueTypeId="4c2fea8f-8eb8-4263-b0a2-103826d43952"/>
+  </producedTypes>
+  <name>ВидыОперацийРасходаДенег</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций расхода денег</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d056db70-baa9-4181-8b10-d6e23d211f11">
+    <name>ОплатаПоставщику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата поставщику</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1dfc1d2d-f712-46ed-b0fb-075988c97d1d">
+    <name>ВозвратПокупателю</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возврат покупателю</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="85cee500-057a-4107-84cd-5224885f783b">
+    <name>ВыдачаПодотчетнику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдача подотчетнику</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="73c5fa72-88f9-44b8-8bef-e2fcf1211640">
+    <name>ВыдачаЗаработнойПлаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдача заработной платы</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

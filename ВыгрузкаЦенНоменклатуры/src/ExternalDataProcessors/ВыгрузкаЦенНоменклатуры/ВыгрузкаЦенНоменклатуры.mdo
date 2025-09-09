@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc0cf07a-1bf1-48b3-b931-de383f315a58">
+  <producedTypes>
+    <objectType typeId="fa04f3d2-f02d-4e59-99f9-8b1b3ed8eb65" valueTypeId="975a0128-f65f-4a32-86d7-07953abd77f7"/>
+  </producedTypes>
+  <name>ВыгрузкаЦенНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выгрузка цен номенклатуры</value>
+  </synonym>
+  <containedObjects classId="c3831ec8-d8d5-4f93-8a22-f9bfae07327f" objectId="f0549944-f050-4d1c-973a-7ad57191458e"/>
+  <defaultForm>ExternalDataProcessor.ВыгрузкаЦенНоменклатуры.Form.Форма</defaultForm>
+  <attributes uuid="5e5945c6-740e-469c-bb60-728504e3d170">
+    <name>ДатаПрайсЛиста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата прайс листа</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="265bb800-9fb2-4aa4-8f42-391b88acc40e">
+    <name>ВидЦены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыЦенПродажи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <forms uuid="1c7b61dd-be44-4e35-91a1-7124ce019d3f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="bd08e23c-2146-4d0b-b118-a746fde68ea8">
+    <name>ПрайсЛист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прайс-лист</value>
+    </synonym>
+  </templates>
+</mdclass:ExternalDataProcessor>

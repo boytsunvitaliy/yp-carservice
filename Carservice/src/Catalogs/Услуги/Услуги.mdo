@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df69337a-82b7-495b-b3b9-2d0320452c7a">
+  <producedTypes>
+    <objectType typeId="e9e7376f-d436-4176-99bd-526d4bb500da" valueTypeId="f62a565f-a7cc-4b06-a81f-3251ae0bd0e9"/>
+    <refType typeId="44775656-004a-4de2-8b70-bdec1b732471" valueTypeId="7df6f4ec-8c10-4e2b-a60d-89fc38d7beec"/>
+    <selectionType typeId="6831522e-d192-4131-af99-1118c301dec8" valueTypeId="99204676-b4ef-4480-a8c3-5decea440b1d"/>
+    <listType typeId="4f5ae010-6656-4c0f-8239-52e271b9fe77" valueTypeId="3a1b62cf-aa3f-4758-bb0d-449fee6ae5f2"/>
+    <managerType typeId="c4c5558a-38c4-4f09-a73a-a2a2709ccae3" valueTypeId="842599a5-3ef4-407c-90dc-867ca881fbd8"/>
+  </producedTypes>
+  <name>Услуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Услуги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Услуги.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Услуги.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Услуга</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Услуги.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Услуги.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.Услуги.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="ea6eaa77-be18-4b4e-b3c3-6ba1b95e6d99">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="b88b9131-db5c-4c86-8af6-6e39ef5d2694">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b496d36a-c911-4130-9898-d7c7aa906f10">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="6020465f-0807-4639-a7c7-5eab1afc17e1">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

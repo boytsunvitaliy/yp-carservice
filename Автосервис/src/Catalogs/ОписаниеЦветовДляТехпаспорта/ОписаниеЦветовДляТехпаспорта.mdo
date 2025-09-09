@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4005d204-07b7-4c0a-9c81-6938f2717b62">
+  <producedTypes>
+    <objectType typeId="c557f516-616e-4b28-ae74-7bc8bd779d31" valueTypeId="0a29b47f-4474-4cf5-b1bc-36c1d7de1d97"/>
+    <refType typeId="6fb8d4b7-d867-4c77-8d30-572f62e9d98d" valueTypeId="ece8dad4-08ed-4fa6-8f1b-6ff2d70a2ff3"/>
+    <selectionType typeId="89855933-09f2-484e-a972-06b662e06d02" valueTypeId="eba51953-9f4b-4023-b4c6-840d548bba80"/>
+    <listType typeId="181337fd-4af5-4e94-adc1-83d17ad70c84" valueTypeId="ab311b54-dbe2-44f2-aff6-96e73e96c605"/>
+    <managerType typeId="efdde65c-de17-443e-818b-0417ba4f5995" valueTypeId="f7388696-ba96-4add-8598-9b3c0921a96f"/>
+  </producedTypes>
+  <name>ОписаниеЦветовДляТехпаспорта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цвета для указания в тех. паспорте</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ОписаниеЦветовДляТехпаспорта.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ОписаниеЦветовДляТехпаспорта.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Цвет для указания в тех. паспорте</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ОписаниеЦветовДляТехпаспорта.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ОписаниеЦветовДляТехпаспорта.Form.ФормаСписка</defaultListForm>
+  <forms uuid="846be9f0-06dd-4b83-9b20-b7b4fa3a4545">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9bddcaf1-79c4-4d9c-ae27-467d29a2e4bb">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

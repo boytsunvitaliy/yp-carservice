@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="83910cf0-540f-4422-93d7-15993f35c471">
+  <producedTypes>
+    <objectType typeId="fd3dc0f0-5ce6-4ba0-a6b8-ddb7405ddcfe" valueTypeId="324d4d63-9971-4d37-97be-1c4d0b8d293f"/>
+    <refType typeId="a343ebdb-d412-4878-ab6f-37b3ef6973e0" valueTypeId="8344762a-3ac0-460d-8487-70444f133e13"/>
+    <selectionType typeId="bb647401-7bd8-4094-bf1d-71530ac392f1" valueTypeId="650e7989-529e-4d94-b4e4-d4bea4f5470c"/>
+    <listType typeId="d9177d5d-2951-48eb-95f5-ed675ae11f73" valueTypeId="e53704ed-eb5e-445d-b1c4-d8ae79c8c4f8"/>
+    <managerType typeId="2d9ad215-fa2d-43d7-b003-9b8225a63438" valueTypeId="ed696eab-9cb2-4261-a77e-158e6c80ed5e"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Пользователи.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Пользователи.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Пользователь</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>50</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="045bc562-53cf-4341-acee-a6782938d6f1">
+    <name>ВнешнийGUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешний GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

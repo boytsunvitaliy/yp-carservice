@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9b58c1db-4593-48fd-9504-e8e49af52b06">
+  <producedTypes>
+    <objectType typeId="55534104-e2b9-4121-b965-77062c3ce182" valueTypeId="fdbadae1-1c21-46d1-a9f7-4e54fa60ce37"/>
+    <refType typeId="9ecf87ef-a747-4e0a-8060-4387e60ec958" valueTypeId="fe70d618-fd20-4e4b-b8fb-014a7043194b"/>
+    <selectionType typeId="b182f9b8-1e0c-44f8-8c8d-47610cb05c3c" valueTypeId="84affe8c-f952-4b63-b811-d122fcb522d4"/>
+    <listType typeId="4b7f2788-5481-40c7-af1e-c4e254b7f22f" valueTypeId="5c6977cd-e9f6-47f0-9167-27677001fb26"/>
+    <managerType typeId="fb6b3eea-a1b2-4c5d-bfa2-79f43a69c9df" valueTypeId="85daed02-c212-49bb-a92c-d9156a648650"/>
+  </producedTypes>
+  <name>Склады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Склады.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Склады.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Склад</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Склады.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Склады.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="7ae14b0e-3f05-4636-9d6a-5c6ffa6fa4d6">
+    <name>МОЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материально-ответственное лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="bfaf8e11-5fa3-464b-8f1f-dccf4e2eede3">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1f18fbbd-51e0-42af-b4ff-0f496a82aefd">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

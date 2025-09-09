@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f6a4cc6d-3794-427d-b0e9-fda005de93d1">
+  <name>Carservice</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автосервис</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="e79f733e-5e61-4123-9e81-a34a70131e40"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="f5be11cb-42aa-4a4f-92dc-8604e3bce140"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="1af3d736-a68b-4cb4-9771-2f64a906c189"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="eb38cb51-be45-4d87-99e8-912d18d4c782"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="b814341d-dfbb-481f-a9ff-a84cebce8fae"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="b009a194-75d9-4f57-91f2-875fe2564243"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="90e960a0-fd66-4e6a-b237-1eabe4110f5c"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>MobileDevice</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.НеавторизованныйПользователь</defaultRoles>
+  <vendor>Бойцун Виталий</vendor>
+  <version>1.0.0.1</version>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultStyle>Style.Автосервис</defaultStyle>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="0e67177f-d1ac-414b-a2fc-08c239211ba9">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <styles>Style.Автосервис</styles>
+  <commonPictures>CommonPicture.Логотип</commonPictures>
+  <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
+  <roles>Role.АвторизованныйПользователь</roles>
+  <roles>Role.НеавторизованныйПользователь</roles>
+  <commonModules>CommonModule.JSONКлиентСервер</commonModules>
+  <commonModules>CommonModule.АвторизацияВызовСервера</commonModules>
+  <commonModules>CommonModule.ЗаписьКлиента</commonModules>
+  <commonModules>CommonModule.ОбщийМодульВызовСервера</commonModules>
+  <commonModules>CommonModule.ОбщийМодульКлиентСервер</commonModules>
+  <commonModules>CommonModule.Пользователи</commonModules>
+  <commonCommands>CommonCommand.Выйти</commonCommands>
+  <commonCommands>CommonCommand.Зарегистрироваться</commonCommands>
+  <commonForms>CommonForm.АутентификацияПользователя</commonForms>
+  <commonForms>CommonForm.РегистрацияПользователя</commonForms>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Услуги</catalogs>
+  <documents>Document.ЗаписьКлиента</documents>
+  <dataProcessors>DataProcessor.ЗаписьНаУслуги</dataProcessors>
+</mdclass:Configuration>

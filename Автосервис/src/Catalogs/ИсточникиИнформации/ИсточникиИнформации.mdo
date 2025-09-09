@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46ab3eee-399e-4fed-9f36-ba414f479c5c">
+  <producedTypes>
+    <objectType typeId="a0d2634c-865a-4404-b14e-6952c2c65ebe" valueTypeId="2d772725-6a44-493b-b6f3-f2ad0a8804d5"/>
+    <refType typeId="3c0a941e-e382-4632-9728-45d584e5afb3" valueTypeId="fdf7fa3a-8986-482f-bec1-76344a8ba24e"/>
+    <selectionType typeId="5938bbfc-a50e-4ebb-a584-acdceabf9ee8" valueTypeId="cfa8b131-f215-461e-8f45-38f3d4859aa5"/>
+    <listType typeId="59f71fc4-3c67-4a3c-8f57-80427f62d369" valueTypeId="8585e126-8e2f-469c-aba1-bc869b37a3a1"/>
+    <managerType typeId="2a3ea34f-8d09-4945-bbe1-2743cd27d060" valueTypeId="78c2a0e4-9612-40f1-8267-aba33c9d78e4"/>
+  </producedTypes>
+  <name>ИсточникиИнформации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники информации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ИсточникиИнформации.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ИсточникиИнформации.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Источник информации</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="4a569a4e-d6f9-4889-849d-ebbc42b096d8">
+      <name>ОтЗнакомых</name>
+      <description>От знакомых</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="5c78b880-49de-4f6a-ac0c-6794211ada1c">
+      <name>РекламаВСоциальныхСетях</name>
+      <description>Реклама в социальных сетях</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="843c01ac-b9ab-49a4-aa5e-4b9146ee2c6e">
+      <name>РекламаВЯндексе</name>
+      <description>Реклама в Яндексе</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИсточникиИнформации.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ИсточникиИнформации.Form.ФормаСписка</defaultListForm>
+  <forms uuid="1dbcd142-5465-44e5-a5fb-974fd71bb618">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9ffb7a02-10ba-4ba1-9c03-725cd79d5f7a">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

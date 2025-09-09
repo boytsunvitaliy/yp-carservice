@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8db8a963-0fb7-4a04-bbad-fd399c71cdc6">
+  <producedTypes>
+    <objectType typeId="628339a7-678b-45f2-981d-2fb3a5efe76f" valueTypeId="e2e39511-4ee8-4fd9-88d7-5edca4090fd1"/>
+    <managerType typeId="819a2b27-b73f-43aa-92f1-806851b52d6a" valueTypeId="0096d02e-e860-46c5-9148-4dc0ed4e9ea5"/>
+  </producedTypes>
+  <name>ДвижениеДенегВКассах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение денег в кассах</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ДвижениеДенегВКассах.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="6eea99b1-cfb9-438a-a02d-f29a85956392">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

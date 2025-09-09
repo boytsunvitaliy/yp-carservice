@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d934868-999a-4e5f-afb2-f697e8e51031">
+  <producedTypes>
+    <objectType typeId="3980547c-f4c3-46b9-aa67-9d638c65466a" valueTypeId="14bb305a-4ac2-462d-ae53-42f725d1c646"/>
+    <refType typeId="fa56839e-8e19-48c2-8784-28440c2829ee" valueTypeId="82d06cc7-feae-4f66-855d-c34aec1450cb"/>
+    <selectionType typeId="db763a80-87cc-4d91-af79-f7988ca5f254" valueTypeId="752663d9-eb0d-4769-b162-aab2e37ce341"/>
+    <listType typeId="f6037a8a-e2ea-41a8-97ad-8eb561072b8e" valueTypeId="b5f12b38-f46b-46ef-b76a-dd07de3f9250"/>
+    <managerType typeId="0af1b9e1-5112-491b-b405-c223d27478df" valueTypeId="efc559d3-9de5-4c05-89be-8fa121ff4dad"/>
+    <containerType typeId="6a8d0ca0-b6ce-4bad-a63e-992dd0b904bb" valueTypeId="ab6a30a3-efb8-4ae8-8f82-a076e823c6d2"/>
+  </producedTypes>
+  <name>ВидыСубконтоХозрасчетные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды субконто хозрасчетные</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконтоХозрасчетные.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид субконто хозрасчетный</value>
+  </objectPresentation>
+  <type>
+    <types>CatalogRef.Кассы</types>
+    <types>CatalogRef.Номенклатура</types>
+    <types>CatalogRef.СтатьиЗатрат</types>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="4f257b62-ebbd-4ee3-ad19-8accf81bba31">
+      <name>Кассы</name>
+      <description>Кассы</description>
+      <code>000000001</code>
+      <type>
+        <types>CatalogRef.Кассы</types>
+      </type>
+    </items>
+    <items id="9b1dcf15-f9d8-4300-9fd7-f6dc7d7a511f">
+      <name>Контрагенты</name>
+      <description>Контрагенты</description>
+      <code>000000002</code>
+      <type>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+    </items>
+    <items id="3d272899-f2a8-4296-a4b9-13b1578a4328">
+      <name>Номенклатура</name>
+      <description>Номенклатура</description>
+      <code>000000003</code>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+    </items>
+    <items id="d0254c0b-83cc-46b0-ac91-c7b3f3611e5c">
+      <name>Сотрудники</name>
+      <description>Сотрудники</description>
+      <code>000000004</code>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+    </items>
+    <items id="def08a32-d476-4d9e-ac70-0694b96c483d">
+      <name>СтатьиЗатрат</name>
+      <description>Статьи затрат</description>
+      <code>000000005</code>
+      <type>
+        <types>CatalogRef.СтатьиЗатрат</types>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

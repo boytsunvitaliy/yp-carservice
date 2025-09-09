@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1bd0d2ba-8f74-4ac3-bab0-f4998fe09348">
+  <producedTypes>
+    <refType typeId="3f7c9d62-be01-498d-be6e-b1eba07d1287" valueTypeId="48dbd933-f5ba-4d83-be85-b3dfa46a5fa7"/>
+    <listType typeId="92ab8c74-71b0-4b19-bbad-1d348f5e110f" valueTypeId="e1621e6b-9a78-4ae1-bf8e-8c98390e5368"/>
+    <managerType typeId="df0bfe89-11b0-4be2-ad31-8e9f5cc4141f" valueTypeId="6174c02b-4d51-4b1f-8052-48d00e3dcd5c"/>
+  </producedTypes>
+  <name>ВидыОперацийПоступленияДенег</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций поступления денег</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6f6935b1-fafb-468d-8fac-46d1340dbb10">
+    <name>ОплатаОтПокупателя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата от покупателя</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5bbf2e54-15f1-408a-b17a-74f074e5ffe9">
+    <name>ВозвратОтПоставщика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возврат от поставщика</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c3f4e06e-2c3e-48d5-ab47-ad2f09bc633e">
+    <name>ВозвратОтПодотчетника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возврат от подотчетника</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6aee3965-27db-4f21-91ca-f064444979dd">
+  <producedTypes>
+    <refType typeId="c49c92e7-b17d-472b-9e15-9a7e7c43ea10" valueTypeId="f8e84cd9-4777-4dc2-aaab-b046f85e83f2"/>
+    <listType typeId="6e60a1ed-a021-479f-a92f-da7e370cf8db" valueTypeId="9cb125bb-6347-4cac-ae82-d4781a13f16c"/>
+    <managerType typeId="83441e1d-5857-49db-a8b7-71273e846359" valueTypeId="44733365-40e0-4956-8b91-8a59f423f7ef"/>
+  </producedTypes>
+  <name>ВидыЦенПродажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды цен продажи</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="28c7a2de-a253-4189-b7d7-91be27553e67">
+    <name>Розничная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Розничная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8c0aa97a-1b2f-43e0-8e5a-8071538ce3be">
+    <name>Дисконт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дисконт</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

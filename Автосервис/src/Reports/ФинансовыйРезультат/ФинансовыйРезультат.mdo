@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f96cabf-50cd-4f84-84b9-4c436537654d">
+  <producedTypes>
+    <objectType typeId="70f1bc10-f66d-4452-8cbb-4dc575afd083" valueTypeId="f15ceac5-e2b8-490f-ad9b-7a3ed0383457"/>
+    <managerType typeId="2865039d-87de-43fb-97d8-b4a03260e110" valueTypeId="a84411d1-7265-4b99-becf-3811c6b16347"/>
+  </producedTypes>
+  <name>ФинансовыйРезультат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Финансовый результат</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ФинансовыйРезультат.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="eb7aabf5-26a7-40d7-9709-23a8e2701d48">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

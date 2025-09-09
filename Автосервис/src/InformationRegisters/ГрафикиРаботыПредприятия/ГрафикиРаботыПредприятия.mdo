@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="484fc87e-4259-4e6f-89df-d7187a8fa512">
+  <producedTypes>
+    <selectionType typeId="5ca83991-b218-4322-8940-4a53515fd25d" valueTypeId="a7c2e10d-2d87-4db9-adea-e03e59ca34e4"/>
+    <listType typeId="1cfd26e2-705e-45f1-82d0-d0d325c3193c" valueTypeId="d1fb761b-6c0b-4576-b96d-e48c4899a41f"/>
+    <managerType typeId="f6d54db1-dffb-4dce-af21-70dcbb100feb" valueTypeId="0ae3d023-0363-4f9f-8a79-b48350ba3d67"/>
+    <recordSetType typeId="58cc086b-9eba-4bc9-94c2-8d8f8c8aa145" valueTypeId="b0dc2abd-800c-4dfe-b4bc-e7e59f636ec3"/>
+    <recordKeyType typeId="63a414b3-a93d-49c3-a8b6-dbc184343bb5" valueTypeId="c53456cb-ae92-43cc-94c6-ad94bd2c74b6"/>
+    <recordType typeId="7dd93f4b-10cb-4bc6-898d-82a0d15735f9" valueTypeId="eb1814c4-b85b-4e23-9b19-32f9c198931b"/>
+    <recordManagerType typeId="12db2ca2-8b03-475d-ad37-9d267c6b41b2" valueTypeId="aa496b70-dfac-419f-905a-831ffc0c4ee7"/>
+  </producedTypes>
+  <name>ГрафикиРаботыПредприятия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работы предприятия</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>График работы предприятия</value>
+  </recordPresentation>
+  <resources uuid="0ed9f20f-55c4-4e0b-9687-ebf86b1d2110">
+    <name>КоличествоЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество часов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:StringValue">
+      <value>24</value>
+    </maxValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9901f869-9b58-4d8d-bb42-76b5422d2438">
+    <name>День</name>
+    <synonym>
+      <key>ru</key>
+      <value>День</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="97b6e2cd-eeae-42d6-a13d-29603dead396">
+    <name>График</name>
+    <synonym>
+      <key>ru</key>
+      <value>График</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГрафикиРаботыСотрудников</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2fa141dd-e997-47ad-8759-7fa37d005bae">
+  <producedTypes>
+    <objectType typeId="575acde2-18c3-4840-a141-d7af6a7c3804" valueTypeId="19a356ea-750d-4908-b8ef-9cfd6785901c"/>
+    <refType typeId="8d19660e-25a9-4d36-87f1-63851a127bef" valueTypeId="d21d1d29-e0c3-47dc-aff0-b8606f346494"/>
+    <selectionType typeId="71db1fca-acbf-4057-948a-752f5164c077" valueTypeId="72533f8d-2fee-490c-bb1b-71252383dfd4"/>
+    <listType typeId="9ee59c9f-072b-4ce7-b572-aa6b5907e431" valueTypeId="b28ddd28-d539-48c3-8c19-19e9dd924603"/>
+    <managerType typeId="60c7e003-5945-4730-a3d7-7b29db22648d" valueTypeId="95fabba5-a065-42fe-b1b0-02190c0c2158"/>
+  </producedTypes>
+  <name>УчетнаяПолитика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УчетнаяПолитика.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.УчетнаяПолитика.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.УчетнаяПолитика.Form.ФормаСписка</defaultListForm>
+  <registerRecords>InformationRegister.УчетнаяПолитика</registerRecords>
+  <registerRecords>AccumulationRegister.ТоварыНаСкладах</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="5392dc14-9cab-45ca-8519-085b8336b8dd">
+    <name>СпособСписанияЗапасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Способ списания запасов</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СпособыСписанияЗапасов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="85414ae4-18fc-455e-a108-f8c2922f84fd">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2e6a2ec1-53ac-4f8e-af25-c173bdd9f676">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="76d42620-7e44-481a-a1bf-28d473d1356e">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a9bd6ec8-73b2-4030-a71b-2ce13d752088">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>

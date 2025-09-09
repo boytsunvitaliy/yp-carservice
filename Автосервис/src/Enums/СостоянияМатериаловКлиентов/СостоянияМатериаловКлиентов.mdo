@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b5e4e33-8346-4232-b50a-c46a4734b71a">
+  <producedTypes>
+    <refType typeId="fe5e4b29-61b6-4b79-8684-33bd10552a87" valueTypeId="c5923027-247c-4f7f-964f-7afbca9775eb"/>
+    <listType typeId="901d0c51-c5bc-4705-9311-88b73089c956" valueTypeId="047e6cd8-38cc-44a2-94e3-43fd7cf757b2"/>
+    <managerType typeId="32602738-9eb5-4a52-81a3-e70a5359ddaa" valueTypeId="eec9b86b-469b-4e1b-ac56-bd8c6f3d61a7"/>
+  </producedTypes>
+  <name>СостоянияМатериаловКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния материалов клиентов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="585b62f2-2ae1-4660-96ab-26b043927b06">
+    <name>Новый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1e96b29d-6857-49f4-bd35-6087fbc1da8e">
+    <name>БУ</name>
+    <synonym>
+      <key>ru</key>
+      <value>БУ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

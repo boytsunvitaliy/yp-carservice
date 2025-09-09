@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc481181-9643-421b-8ce5-84bbefcf29a2">
+  <producedTypes>
+    <refType typeId="7261a88a-9887-41c6-bff2-54f980cf5c7a" valueTypeId="b1f8c65b-9819-44fd-90c5-d574ce52b796"/>
+    <listType typeId="4c1b332f-1aa7-41e7-b34d-27887b2adcd7" valueTypeId="bd265dcb-5c98-4d98-993b-64386b07ef19"/>
+    <managerType typeId="ea8d8438-77fa-4e9f-ae4d-cf7325736ee4" valueTypeId="65299235-dcb5-458a-a259-47255bc9bca4"/>
+  </producedTypes>
+  <name>ТипыОрганизаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы организаций</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="961057b3-bebd-420e-89f4-0a1a7531a071">
+    <name>ЮридическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юридическое лицо</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7edf1b30-f5e7-4b3f-aea9-0636a25e3c61">
+    <name>ИндивидуальныйПредприниматель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индивидуальный предприниматель</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

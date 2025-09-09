@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e461dfe-7e2f-461c-830f-d5bfe67a72e2">
+  <producedTypes>
+    <refType typeId="7cac22f2-f34b-44a9-8ace-912b7afad4c1" valueTypeId="f3f8c90d-323f-4e03-a774-d140e9aba1cb"/>
+    <listType typeId="bb5045a5-33b1-43c1-bef9-2b3a5cd8f746" valueTypeId="1daedf2f-600b-4f08-984a-3e076a36b3fc"/>
+    <managerType typeId="1febc818-f392-4244-a7e7-bc9c82fda4c8" valueTypeId="48e3ff88-b9cb-4fff-b7f5-24f071483edb"/>
+  </producedTypes>
+  <name>ПолФизическогоЛица</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пол физического лица</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d6260a55-18c8-4d08-9495-0980871cd798">
+    <name>Мужской</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мужской</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b953487a-8b12-4704-a926-7f270fe4c613">
+    <name>Женский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Женский</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

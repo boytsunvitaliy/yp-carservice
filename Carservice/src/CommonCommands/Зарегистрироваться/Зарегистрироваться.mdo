@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e3a1716d-2759-446f-b19e-f4ebb3dc9fe4">
+  <name>Зарегистрироваться</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарегистрироваться</value>
+  </synonym>
+  <group>NavigationPanelImportant</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

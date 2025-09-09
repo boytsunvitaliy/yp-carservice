@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6107bca5-bd8c-4d91-a14a-cf4d74be6f9e">
+  <name>КассовыйОрдерКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кассовый ордер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

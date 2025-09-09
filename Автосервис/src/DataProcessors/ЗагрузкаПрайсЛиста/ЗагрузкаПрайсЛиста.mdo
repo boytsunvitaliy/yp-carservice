@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8d5d220a-5d93-4202-bf01-4e42cf899dcd">
+  <producedTypes>
+    <objectType typeId="4935c921-137b-4425-a64e-dcfb22ee8759" valueTypeId="8f5115b3-47de-4a4b-9f6e-157dd3bbc2a1"/>
+    <managerType typeId="7672ce33-1231-4a08-bcce-bf9a23059e09" valueTypeId="87ec76ac-acd1-4cc8-9fa8-387e4a404e45"/>
+  </producedTypes>
+  <name>ЗагрузкаПрайсЛиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка Прайс-листа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаПрайсЛиста.Form.Форма</defaultForm>
+  <attributes uuid="03772c5f-e096-4457-9ff1-62abd41880e8">
+    <name>ДатаПрайсЛиста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата Прайс-листа</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="c304a8ad-b724-454f-baaf-817c94bbf244">
+    <name>ВидЦеныПродажи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены продажи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыЦенПродажи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <forms uuid="bef27d88-0221-4b40-9cb9-bc40f6f550f7">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

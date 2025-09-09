@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="35474bf1-f262-453d-8141-ee55feeec44d">
+  <name>CustomerOrders</name>
+  <synonym>
+    <key>ru</key>
+    <value>Customer orders</value>
+  </synonym>
+  <rootURL>customerOrders</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="7ed2b770-7987-4d6f-aa9e-29fcbf039a89">
+    <name>CreateOrder</name>
+    <synonym>
+      <key>ru</key>
+      <value>Create order</value>
+    </synonym>
+    <template>/createOrder</template>
+    <methods uuid="61df7d2a-1df5-4905-8a7b-dac9efd142d1">
+      <name>POST</name>
+      <synonym>
+        <key>ru</key>
+        <value>POST</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>CreateOrderPOST</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

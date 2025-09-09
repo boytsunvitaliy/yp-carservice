@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89ba5110-4f9c-48ac-ac15-005fbe92bc24">
+  <name>Users</name>
+  <synonym>
+    <key>ru</key>
+    <value>Users</value>
+  </synonym>
+  <rootURL>users</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="1b9ba5be-2b9b-42e6-8fdd-eea982ad36b2">
+    <name>Login</name>
+    <synonym>
+      <key>ru</key>
+      <value>Login</value>
+    </synonym>
+    <template>/login</template>
+    <methods uuid="bdd2a28c-27c5-41c0-87ee-6c3cac0e056f">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>LoginGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="5e371756-53cf-4f2e-a4ae-6eabb89c96af">
+    <name>Register</name>
+    <synonym>
+      <key>ru</key>
+      <value>Register</value>
+    </synonym>
+    <template>/register</template>
+    <methods uuid="e2215a58-9a35-41ea-a39d-13f460acca80">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>RegisterGET</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

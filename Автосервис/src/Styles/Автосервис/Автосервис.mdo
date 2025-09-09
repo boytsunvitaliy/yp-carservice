@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Style xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61a320fe-3282-4c7a-ab19-04c336401a28">
+  <name>Автосервис</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автосервис</value>
+  </synonym>
+</mdclass:Style>

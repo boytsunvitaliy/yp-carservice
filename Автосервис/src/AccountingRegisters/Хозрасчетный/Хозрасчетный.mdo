@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccountingRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f324cdc-f5a3-4733-a899-1f3865dd62cd">
+  <producedTypes>
+    <selectionType typeId="a1d5d226-fec5-48e5-9841-28a7cc6b24d5" valueTypeId="3895d153-e140-4ff8-9abc-58f821e4bacd"/>
+    <listType typeId="9397c167-d8e9-4bb5-86ab-12c90b54cc49" valueTypeId="ac0e2a3d-81cb-4b2b-8c26-e9d222f5a543"/>
+    <managerType typeId="51176170-202c-42f2-8f67-070a50b4d54a" valueTypeId="45a72003-5c22-4693-b0b3-69976ce46a14"/>
+    <recordSetType typeId="79b6a043-e6fb-4fe8-8e05-a7e6b44bac5e" valueTypeId="26bb70f2-4673-42a2-a6cd-d220b8820c1e"/>
+    <recordKeyType typeId="61835751-0a0b-4942-8fff-ab719f8ddf36" valueTypeId="c2470cd8-f36c-4c52-a329-ef5b75d652a0"/>
+    <recordType typeId="196723ef-c859-430b-9e7b-d067ac8af495" valueTypeId="c2a70de9-4a74-46b0-b3d2-9072aafa0af7"/>
+    <extDimensionsType typeId="3a8e1d48-2e4e-47b7-bed7-9e168c3c5e59" valueTypeId="05e794e8-791d-429b-9b81-756ea17b6606"/>
+  </producedTypes>
+  <name>Хозрасчетный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журнал бухгалтерских проводок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <chartOfAccounts>ChartOfAccounts.Хозрасчетный</chartOfAccounts>
+  <correspondence>true</correspondence>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Журнал проводок</value>
+  </listPresentation>
+  <resources uuid="e0447738-7682-40e4-9f5f-e6d6b40a4b43">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <balance>true</balance>
+  </resources>
+  <attributes uuid="939c7d30-5b41-40d8-ad2a-7ab02fa050c1">
+    <name>Содержание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Содержание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+</mdclass:AccountingRegister>

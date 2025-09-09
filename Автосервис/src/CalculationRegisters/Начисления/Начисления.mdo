@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76d5942b-5b5e-466a-822e-a777f6cc535e">
+  <producedTypes>
+    <selectionType typeId="ad18e500-0576-480e-94c4-b504267c2114" valueTypeId="e618e3b0-163c-4694-9dc6-2cf9386d02df"/>
+    <listType typeId="df12a2f4-ae8f-4dfe-b4b1-fb76597af7a7" valueTypeId="6a61ab0d-db2c-4c4e-800e-a8ae7108c61a"/>
+    <managerType typeId="1ce4c3b3-cd4e-45b1-96b3-912117b29302" valueTypeId="cb712d4b-7d47-4b01-be58-04f2022d9b68"/>
+    <recordSetType typeId="692e3e99-1bc5-4e29-a434-7bd5dee72ba1" valueTypeId="37ca839a-edfa-4da3-b8f6-1aec0c5a391d"/>
+    <recordKeyType typeId="65c9a618-939e-4126-b3dc-2ef7104f33ae" valueTypeId="922846f3-8d26-4bf9-86fc-5e60e9cdfb7c"/>
+    <recordType typeId="61f91f09-b9e1-44c3-bdb6-fb2ef6b9785c" valueTypeId="b7a56e3f-09c4-45e2-a22b-a1efe310b765"/>
+    <recalcsType typeId="1ea40b70-ceed-4c02-8ee4-0a7d7ad4c1e7" valueTypeId="b7091990-2ba3-4c24-bb28-88061974f12e"/>
+  </producedTypes>
+  <name>Начисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <basePeriod>true</basePeriod>
+  <schedule>InformationRegister.ГрафикиРаботыПредприятия</schedule>
+  <scheduleValue>InformationRegister.ГрафикиРаботыПредприятия.Resource.КоличествоЧасов</scheduleValue>
+  <scheduleDate>InformationRegister.ГрафикиРаботыПредприятия.Dimension.День</scheduleDate>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.Начисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7d56acda-be3a-472c-9e1e-2ef3b7a87d5f">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="6d0b1d03-3e03-41d4-b1da-effccdf9c528">
+    <name>ПоказательРасчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показатель расчета</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="1ad7043f-4e4a-466e-a474-14fb4eb81328">
+    <name>График</name>
+    <synonym>
+      <key>ru</key>
+      <value>График</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГрафикиРаботыСотрудников</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <scheduleLink>InformationRegister.ГрафикиРаботыПредприятия.Dimension.График</scheduleLink>
+  </attributes>
+  <dimensions uuid="811dacff-d93f-46b9-9b6f-186afe8167cf">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

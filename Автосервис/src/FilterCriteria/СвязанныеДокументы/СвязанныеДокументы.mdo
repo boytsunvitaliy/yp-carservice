@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FilterCriterion xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f977898-834f-458a-810a-d863d769c84e">
+  <producedTypes>
+    <listType typeId="0245f160-66c7-4630-bd19-dacb7c381663" valueTypeId="7a8e1fa0-5c6d-45f5-aae0-ebf675db389c"/>
+    <managerType typeId="81665d77-45e1-4e25-aa82-a842d8ad5f4a" valueTypeId="3ccc8761-d519-49d2-a978-36c2aa1fc9c7"/>
+  </producedTypes>
+  <name>СвязанныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Связанные документы</value>
+  </synonym>
+  <type>
+    <types>DocumentRef.Реализация</types>
+    <types>DocumentRef.РасходныйКассовыйОрдер</types>
+    <types>DocumentRef.ПриходныйКассовыйОрдер</types>
+    <types>DocumentRef.ЗаказНаряд</types>
+    <types>DocumentRef.ПоступлениеТоваровИУслуг</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <content>Document.ПриходныйКассовыйОрдер.Attribute.ДокументОснование</content>
+  <content>Document.РасходныйКассовыйОрдер.Attribute.ДокументОснование</content>
+  <content>Document.Реализация.Attribute.ДокументОснование</content>
+</mdclass:FilterCriterion>

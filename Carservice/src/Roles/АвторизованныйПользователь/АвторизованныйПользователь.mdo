@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e313c69d-b8dd-4133-9403-d741666ee455">
+  <name>АвторизованныйПользователь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Авторизованный пользователь</value>
+  </synonym>
+</mdclass:Role>

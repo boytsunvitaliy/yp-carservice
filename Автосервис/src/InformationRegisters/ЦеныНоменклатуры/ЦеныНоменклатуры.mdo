@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed8c784b-3604-4c3c-ba73-be92e9f0a8fc">
+  <producedTypes>
+    <selectionType typeId="7a8d4c8c-f765-45ad-ac0e-7db04ba4aa69" valueTypeId="ca292e80-fad8-4adb-b34f-8c946a265414"/>
+    <listType typeId="030db105-ca8c-4efe-8646-78dfaa7e9a67" valueTypeId="215e6243-d7d9-49a5-adde-8db21899a9ee"/>
+    <managerType typeId="06db7c24-58d9-4a11-8f57-7a5f9850b4e1" valueTypeId="4d786974-f3cb-4dcc-b73a-f435efa0d155"/>
+    <recordSetType typeId="a6d29aca-9cd1-4670-9423-31df5e8c0766" valueTypeId="9802a4cc-6cb0-4e67-a740-2751d2aa61ee"/>
+    <recordKeyType typeId="0ce30c94-ac7d-49ec-829c-23ec0dabd90d" valueTypeId="f7854143-2bc0-4ae3-9e3c-849ed3f3c39e"/>
+    <recordType typeId="b2cdeb7c-b029-4b0b-8be2-27a7530d533b" valueTypeId="c3680243-047b-43e6-bd47-56ee2fcc8cec"/>
+    <recordManagerType typeId="69818ff2-22d8-4783-9091-f57abb07b842" valueTypeId="67717f71-ca7c-4899-85ef-2d9a7e92230b"/>
+  </producedTypes>
+  <name>ЦеныНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ЦеныНоменклатуры.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ЦеныНоменклатуры.Form.ФормаСписка</defaultListForm>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Цена номенклатуры</value>
+  </recordPresentation>
+  <resources uuid="1478c47e-743c-4a9f-8b27-d563c2c6049d">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФинансовыеДанные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="07aff010-6be6-42a5-ad93-81101a77bd89">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e05632d2-ec1c-4e80-bc6d-bf5611f01dae">
+    <name>ВидЦены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыЦенПродажи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="3664d73f-8abb-4be5-a6a3-8af851e37138">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="88d1c748-90f3-4ab1-a19a-2dac5e446400">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

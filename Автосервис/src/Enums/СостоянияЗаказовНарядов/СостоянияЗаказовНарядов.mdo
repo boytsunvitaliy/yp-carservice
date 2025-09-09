@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a5d84297-ae6f-493d-9736-a8ca4ecde431">
+  <producedTypes>
+    <refType typeId="a416b81b-795f-467f-9904-2406e802f4de" valueTypeId="8e7f7628-a6cb-43a9-872b-a9e2eb7a1515"/>
+    <listType typeId="285530fd-1ddc-4321-8e7f-31ad4c841bac" valueTypeId="eb45be5c-5ace-4248-acff-5f8deee3033a"/>
+    <managerType typeId="4caef9c7-9e01-4f23-b0ba-33fc69fed562" valueTypeId="5a74ee78-d914-4393-b517-aea8b64fb0d7"/>
+  </producedTypes>
+  <name>СостоянияЗаказовНарядов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния заказов-нарядов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="da73ab33-b582-4ab7-be74-e5f94d17b2bb">
+    <name>ПредварительнаяЗапись</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предварительная запись</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="89c73a9c-3c66-46cf-8bc4-30947bebd9ac">
+    <name>ПринятВРемонт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принят в ремонт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="16b3200c-ee5e-4e73-9254-f83bd567de0a">
+    <name>Ремонтируется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ремонтируется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="72c50fe8-8a1e-40a4-90f5-be368c308fc8">
+    <name>РемонтЗавершен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ремонт завершен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="12209150-7b38-4b2b-93e0-439d2ec41a89">
+    <name>ПринятЗаказчиком</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принят заказчиком</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

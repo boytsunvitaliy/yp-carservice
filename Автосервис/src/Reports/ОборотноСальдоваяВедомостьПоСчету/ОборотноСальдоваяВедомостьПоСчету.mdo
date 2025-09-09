@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08149f8d-db95-4ed8-8bbf-0b57245a2b46">
+  <producedTypes>
+    <objectType typeId="b5162846-f302-4476-a2d9-3244c6e01030" valueTypeId="ec214f7a-eeba-4fec-9df1-7a7d748c9710"/>
+    <managerType typeId="3cd3f8bf-f203-4a33-9c02-1b3be26a55d6" valueTypeId="778a3f0f-1ccf-462b-ba70-393312963959"/>
+  </producedTypes>
+  <name>ОборотноСальдоваяВедомостьПоСчету</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оборотно сальдовая ведомость по счету</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОборотноСальдоваяВедомостьПоСчету.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="0830e189-ef64-417b-8da5-212459024a95">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

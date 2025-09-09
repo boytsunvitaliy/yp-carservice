@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cadd0114-8e0a-4588-ac1f-0076925f3083">
+  <name>ИспользоватьCклады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать cклады</value>
+  </synonym>
+  <location>Constant.ИспользоватьCклады</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Склады</content>
+  <content>Document.ПоступлениеТоваровИУслуг.Attribute.Склад</content>
+  <content>Document.ЗаказНаряд.Attribute.Склад</content>
+  <content>Document.Реализация.Attribute.Склад</content>
+  <content>AccumulationRegister.МатериалыЗаказчиков.Dimension.Склад</content>
+  <content>AccumulationRegister.ТоварыНаСкладах.Dimension.Склад</content>
+</mdclass:FunctionalOption>
